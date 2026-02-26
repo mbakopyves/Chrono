@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Chronometre</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body class="bg-green-700 overflow-hidden flex flex-row justify-center items-center h-screen">
+    <div class="flex flex-col justify-center items-center bg-white w-120 h-fit rounded-xl p-3 gap-6">
+        <div class="border-2 flex flex-row items-center border-gray-300 w-full h-fit rounded-2xl py-3 px-8 justify-around font-bold text-[2.6125rem] shadow-xl">
+            <p class="font-(family-name:--font-parisienne)">0h: </p>
+            <p class="font-(family-name:--font-parisienne)">0min: </p>
+            <p class="font-(family-name:--font-parisienne)">0s: </p>
+            <p class="font-(family-name:--font-parisienne)">0ms</p>
+        </div>
+        <div class="flex flex-row justify-between items-center w-full h-fit gap-4">
+            <button class="w-full h-fit bg-green-700 hover:bg-green-800 text-white font-bold py-1.5 px-4 rounded cursor-pointer shadow-lg hover:shadow-green-800/60 transition duration-300">Start</button>
+            <button class="w-full h-fit bg-green-700 hover:bg-green-800 text-white font-bold py-1.5 px-4 rounded cursor-pointer shadow-lg hover:shadow-green-800/60 transition duration-300">Stop</button>
+            <button class="w-full h-fit bg-green-700 hover:bg-green-800 text-white font-bold py-1.5 px-4 rounded cursor-pointer shadow-lg hover:shadow-green-800/60 transition duration-300">Reset</button>
+        </div>
+    </div>
+    <script src="./index.js"></script>
+  </body>
+</html>
